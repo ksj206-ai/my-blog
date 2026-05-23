@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PulseHealth - A high-end professional digital health, medical AI, and wellness tech blog exploring innovations in modern healthcare, clinical informatics, and UX.">
+  <meta name="keywords" content="Healthcare, HealthTech, Digital Health, Medical AI, Wellness Tracker, BMI Calculator, Telemedicine, Patient UX, Blog">
+  <meta name="author" content="PulseHealth">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ksj206-ai.github.io/my-blog/">
+  <meta property="og:title" content="PulseHealth | Digital Health & Wellness Tech Blog">
+  <meta property="og:description" content="Explore advanced insights at the intersection of medicine, Artificial Intelligence, and user-centric design.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1200&q=80">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="PulseHealth | Digital Health & Wellness Tech Blog">
+  <meta property="twitter:description" content="Explore advanced insights at the intersection of medicine, Artificial Intelligence, and user-centric design.">
+
+  <title>PulseHealth | Digital Health, AI & Wellness Blog</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+  <!-- Dynamic Gradient Background Shapes -->
+  <div class="bg-gradient-orb orb-1"></div>
+  <div class="bg-gradient-orb orb-2"></div>
+  <div class="bg-gradient-orb orb-3"></div>
+
+  <!-- Header & Sticky Glass Navigation -->
+  <header id="header" class="site-header">
+    <div class="header-container">
+      <a href="#" class="logo-link" id="logo">
+        <svg class="heartbeat-logo" viewBox="0 0 100 40" xmlns="http://www.w3.org/2000/svg">
+          <path d="M 0,20 L 30,20 L 37,5 L 43,35 L 50,15 L 54,23 L 58,20 L 100,20" fill="none" stroke="var(--accent-glow)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span class="logo-text">Pulse<span class="logo-highlight">Health</span></span>
+      </a>
+
+      <!-- Desktop Nav Menu -->
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#wellness" class="nav-link">Wellness</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#articles" class="nav-link">Articles</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Theme Switcher & Mobile Menu Trigger -->
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle light/dark theme">
+          <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button id="mobile-menu-toggle" class="mobile-menu-btn" aria-label="Open navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Dropdown -->
+    <div id="mobile-nav" class="mobile-nav-menu">
+      <ul class="mobile-nav-list">
+        <li><a href="#hero" class="mobile-nav-link">Home</a></li>
+        <li><a href="#wellness" class="mobile-nav-link">Wellness</a></li>
+        <li><a href="#about" class="mobile-nav-link">About</a></li>
+        <li><a href="#articles" class="mobile-nav-link">Articles</a></li>
+        <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="section-container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            <span class="badge-text">Bridging Healthcare & Technology</span>
+          </div>
+          <h1 class="hero-title">
+            Decoding the Future of <br>
+            <span id="typing-text" class="gradient-text">Healthcare</span>
+          </h1>
+          <p class="hero-description">
+            A research journal and sandbox exploring artificial intelligence, smart wearables, medical interface design, and wellness tools designed to optimize patient-centric care.
+          </p>
+          <div class="hero-ctas">
+            <a href="#articles" class="btn btn-primary shadow-glow">
+              Explore Research
+              <svg class="btn-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#wellness" class="btn btn-secondary">
+              Calculate Wellness Metric
+            </a>
+          </div>
+        </div>
+
+        <!-- Premium SVG Medical Tech Art Illustration -->
+        <div class="hero-visual">
+          <div class="visual-container">
+            <div class="pulse-grid"></div>
+            <div class="floating-circle circle-glow"></div>
+            <svg class="medical-dashboard-svg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="primary-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="var(--accent-glow)" stop-opacity="0.8"/>
+                  <stop offset="100%" stop-color="var(--secondary-glow)" stop-opacity="0.8"/>
+                </linearGradient>
+                <linearGradient id="circle-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="var(--accent-glow)" stop-opacity="0.3"/>
+                  <stop offset="100%" stop-color="transparent" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <!-- Outer glowing dashboard ring -->
+              <circle cx="200" cy="200" r="160" fill="none" stroke="url(#circle-grad)" stroke-width="2" stroke-dasharray="10 6 40 4" class="anim-spin" />
+              <circle cx="200" cy="200" r="130" fill="none" stroke="url(#primary-grad)" stroke-width="1.5" stroke-dasharray="5 5" class="anim-spin-reverse" />
+              <!-- Hologram Pulse Wave -->
+              <path d="M 50,200 Q 100,200 120,200 T 140,110 T 160,280 T 180,180 T 200,210 T 210,200 L 350,200" fill="none" stroke="url(#primary-grad)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" class="anim-pulse-path" />
+              <!-- Technical crosshairs -->
+              <line x1="200" y1="20" x2="200" y2="380" stroke="var(--text-muted)" stroke-width="0.5" stroke-dasharray="4 8" />
+              <line x1="20" y1="200" x2="380" y2="200" stroke="var(--text-muted)" stroke-width="0.5" stroke-dasharray="4 8" />
+              <!-- Core Glowing Shield/Heart -->
+              <g transform="translate(175, 175) scale(1.5)">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z" fill="url(#primary-grad)" class="anim-heartbeat" />
+              </g>
+              <!-- Technical data overlays -->
+              <rect x="60" y="60" width="80" height="30" rx="5" fill="var(--glass-bg)" stroke="var(--border-color)" stroke-width="1" />
+              <text x="70" y="80" fill="var(--accent-glow)" font-family="'Outfit', sans-serif" font-size="11" font-weight="600">SYS 120</text>
+              <rect x="260" y="310" width="80" height="30" rx="5" fill="var(--glass-bg)" stroke="var(--border-color)" stroke-width="1" />
+              <text x="270" y="330" fill="var(--secondary-glow)" font-family="'Outfit', sans-serif" font-size="11" font-weight="600">HR 72 BPM</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wellness Calculator / Tracker Section -->
+    <section id="wellness" class="wellness-section scroll-reveal">
+      <div class="section-container">
+        <div class="section-header text-center">
+          <h2 class="section-title">Interactive <span class="gradient-text">Wellness Hub</span></h2>
+          <p class="section-subtitle">Empower your health journey with real-time digital screening and daily tracking utilities.</p>
+        </div>
+
+        <div class="wellness-grid">
+          <!-- Card 1: BMI Calculator -->
+          <div class="wellness-card glass-card shadow-card" id="bmi-card">
+            <div class="card-glow-border"></div>
+            <div class="card-icon-header">
+              <div class="icon-circle bg-emerald">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path>
+                  <line x1="7" y1="7" x2="7.01" y2="7"></line>
+                </svg>
+              </div>
+              <h3 class="card-title">Precision BMI Calculator</h3>
+            </div>
+            <p class="card-desc">Calculate your Body Mass Index (BMI) instantly using clinically approved weight formulas.</p>
+            
+            <div class="bmi-form">
+              <div class="form-row">
+                <div class="input-group">
+                  <label for="bmi-height" class="form-label">Height (cm)</label>
+                  <input type="number" id="bmi-height" placeholder="e.g. 175" min="100" max="250" required class="form-input">
+                </div>
+                <div class="input-group">
+                  <label for="bmi-weight" class="form-label">Weight (kg)</label>
+                  <input type="number" id="bmi-weight" placeholder="e.g. 70" min="30" max="250" required class="form-input">
+                </div>
+              </div>
+              <button id="btn-bmi-calc" class="btn btn-accent btn-full">
+                <span>Analyze Metrics</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="btn-icon">
+                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                </svg>
+              </button>
+            </div>
+
+            <!-- BMI Result (Initially Hidden) -->
+            <div id="bmi-result" class="bmi-result-box hidden">
+              <div class="result-score-container">
+                <span class="result-label">Your BMI Index</span>
+                <span id="bmi-score" class="result-score">22.9</span>
+              </div>
+              <div class="result-badge-container">
+                <span id="bmi-status-badge" class="badge-status">Normal</span>
+              </div>
+              <div class="bmi-bar-container">
+                <div class="bmi-bar-track">
+                  <div id="bmi-bar-pointer" class="bmi-pointer" style="left: 50%;"></div>
+                  <div class="bmi-bar-zone zone-under"></div>
+                  <div class="bmi-bar-zone zone-normal"></div>
+                  <div class="bmi-bar-zone zone-over"></div>
+                  <div class="bmi-bar-zone zone-obese"></div>
+                </div>
+                <div class="bmi-bar-labels">
+                  <span>18.5</span>
+                  <span>25.0</span>
+                  <span>30.0</span>
+                </div>
+              </div>
+              <p id="bmi-feedback" class="bmi-feedback-text">
+                Your score suggests you have a healthy weight. Keep maintaining physical activity and clean dietary habits!
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 2: Hydration & Water Tracker -->
+          <div class="wellness-card glass-card shadow-card" id="hydration-card">
+            <div class="card-glow-border"></div>
+            <div class="card-icon-header">
+              <div class="icon-circle bg-cyan">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+                </svg>
+              </div>
+              <h3 class="card-title">Daily Hydration Sync</h3>
+            </div>
+            <p class="card-desc">Track, log, and maintain healthy hydration targets. Health organizations recommend 8 cups (2L) daily.</p>
+            
+            <div class="hydration-tracker-ui">
+              <div class="tracker-main">
+                <!-- Circular Water Cup SVG representation -->
+                <div class="water-container">
+                  <div class="cup-glass">
+                    <div id="water-fill" class="water-level" style="height: 0%;">
+                      <div class="water-wave"></div>
+                    </div>
+                  </div>
+                </div>
+                <div class="tracker-stats">
+                  <div class="stats-number"><span id="cups-count">0</span> / 8</div>
+                  <div class="stats-label">Cups Logged</div>
+                  <div class="progress-bar-linear">
+                    <div id="hydration-progress" class="progress-bar-fill" style="width: 0%;"></div>
+                  </div>
+                  <div id="hydration-percentage" class="stats-percentage">0% Accomplished</div>
+                </div>
+              </div>
+
+              <div class="tracker-actions">
+                <button id="btn-water-minus" class="btn btn-control" aria-label="Decrease water logged">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                </button>
+                <button id="btn-water-plus" class="btn btn-water-add" aria-label="Add glass of water">
+                  <svg class="cup-add-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M17 8h1a4 4 0 1 1 0 8h-1"></path>
+                    <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"></path>
+                    <line x1="6" y1="2" x2="6" y2="4"></line>
+                    <line x1="10" y1="2" x2="10" y2="4"></line>
+                    <line x1="14" y1="2" x2="14" y2="4"></line>
+                  </svg>
+                  <span>Log 1 Cup (250ml)</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Expertise Grid Section -->
+    <section id="about" class="about-section scroll-reveal">
+      <div class="section-container grid-two-cols">
+        <!-- Profile Column -->
+        <div class="about-profile-card glass-card">
+          <div class="profile-glow"></div>
+          <div class="profile-avatar-container">
+            <!-- Styling Avatar Mockup using high-end SVG -->
+            <div class="avatar-frame">
+              <svg class="avatar-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="avatar-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="var(--accent-glow)"/>
+                    <stop offset="100%" stop-color="var(--secondary-glow)"/>
+                  </linearGradient>
+                </defs>
+                <circle cx="50" cy="50" r="45" fill="none" stroke="url(#avatar-grad)" stroke-width="2" />
+                <path d="M 50,15 A 16,16 0 0,1 50,47 A 16,16 0 0,1 50,15 Z" fill="url(#avatar-grad)" opacity="0.85" />
+                <path d="M 22,82 C 22,60 35,54 50,54 C 65,54 78,60 78,82 Z" fill="url(#avatar-grad)" opacity="0.9" />
+              </svg>
+            </div>
+            <div class="profile-online-badge">
+              <span class="online-pulse"></span>
+              Research Active
+            </div>
+          </div>
+          
+          <h3 class="profile-name">About the Researcher</h3>
+          <p class="profile-title">Digital Health Architect & Medical IT Analyst</p>
+          <p class="profile-bio">
+            Spearheading software initiatives at the intersection of healthcare technology and clinical automation. Exploring high-efficiency pipelines in medical AI diagnostics and patient usability metrics to deliver state-of-the-art experiences.
+          </p>
+
+          <div class="profile-meta">
+            <div class="meta-item">
+              <span class="meta-icon">📍</span>
+              <span class="meta-text">Seoul, South Korea</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-icon">✉️</span>
+              <span class="meta-text">healthtech.expert@gmail.com</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Expertise Column -->
+        <div class="about-expertise">
+          <div class="section-header align-left">
+            <h2 class="section-title">Clinical & Technical <span class="gradient-text">Expertise</span></h2>
+            <p class="section-subtitle">Deep research domains specializing in optimizing medical environments through computational systems.</p>
+          </div>
+
+          <div class="expertise-grid">
+            <!-- Expertise 1 -->
+            <div class="expertise-card">
+              <div class="expertise-icon bg-emerald-light">🧠</div>
+              <div>
+                <h4 class="expertise-title">Medical Artificial Intelligence</h4>
+                <p class="expertise-desc">Applying neural networks for computer-aided diagnosis in medical imaging and risk predictions.</p>
+              </div>
+            </div>
+
+            <!-- Expertise 2 -->
+            <div class="expertise-card">
+              <div class="expertise-icon bg-blue-light">📊</div>
+              <div>
+                <h4 class="expertise-title">Health Informatics</h4>
+                <p class="expertise-desc">Modeling data pipelines, electronic medical health records (EHR), and patient telemetry integrations.</p>
+              </div>
+            </div>
+
+            <!-- Expertise 3 -->
+            <div class="expertise-card">
+              <div class="expertise-icon bg-purple-light">📲</div>
+              <div>
+                <h4 class="expertise-title">Telemedicine & Remote Care</h4>
+                <p class="expertise-desc">Designing reliable WebRTC portals, real-time vital streams, and IoT wearable synchronizations.</p>
+              </div>
+            </div>
+
+            <!-- Expertise 4 -->
+            <div class="expertise-card">
+              <div class="expertise-icon bg-pink-light">✨</div>
+              <div>
+                <h4 class="expertise-title">Clinical Patient UX</h4>
+                <p class="expertise-desc">Creating accessible interfaces for elderly patients, satisfying high-standard WCAG contrast rules.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog Articles Grid Section -->
+    <section id="articles" class="articles-section scroll-reveal">
+      <div class="section-container">
+        <div class="section-header text-center">
+          <h2 class="section-title">Latest <span class="gradient-text">Research & Articles</span></h2>
+          <p class="section-subtitle">Technical papers, case evaluations, and trend analyses of the healthcare IT landscape.</p>
+        </div>
+
+        <div class="articles-grid">
+          <!-- Article 1 -->
+          <article class="article-card glass-card">
+            <div class="article-img-container">
+              <!-- Inline placeholder representing abstract neural/medical network -->
+              <svg class="article-svg-thumbnail" viewBox="0 0 300 180" xmlns="http://www.w3.org/2000/svg">
+                <rect width="100%" height="100%" fill="var(--glass-bg)" />
+                <circle cx="150" cy="90" r="40" fill="none" stroke="var(--accent-glow)" stroke-width="1.5" opacity="0.6" />
+                <path d="M50 90 L120 90 L140 40 L160 140 L180 80 L190 100 L250 90" fill="none" stroke="var(--accent-glow)" stroke-width="2.5" />
+                <circle cx="140" cy="40" r="4" fill="var(--secondary-glow)" />
+                <circle cx="160" cy="140" r="4" fill="var(--secondary-glow)" />
+              </svg>
+              <div class="article-tag">AI & Machine Learning</div>
+            </div>
+            <div class="article-body">
+              <div class="article-meta">
+                <span class="article-date">May 20, 2026</span>
+                <span class="article-divider">•</span>
+                <span class="article-read-time">5 min read</span>
+              </div>
+              <h3 class="article-title"><a href="#articles">How AI is Revolutionizing Modern Clinical Diagnostics</a></h3>
+              <p class="article-summary">
+                An analysis of machine learning integration in high-performance diagnostic tools. Exploring deep convolutional networks that identify lesions with expert accuracy.
+              </p>
+              <a href="#articles" class="article-link">
+                Read Publication
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="link-arrow">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 2 -->
+          <article class="article-card glass-card">
+            <div class="article-img-container">
+              <svg class="article-svg-thumbnail" viewBox="0 0 300 180" xmlns="http://www.w3.org/2000/svg">
+                <rect width="100%" height="100%" fill="var(--glass-bg)" />
+                <g fill="none" stroke="var(--secondary-glow)" stroke-width="1.5" opacity="0.5">
+                  <circle cx="90" cy="90" r="30" />
+                  <circle cx="210" cy="90" r="30" />
+                  <path d="M120 90 L180 90" stroke-dasharray="3 3" />
+                </g>
+                <path d="M150 40 L150 140" fill="none" stroke="var(--accent-glow)" stroke-width="2" />
+                <rect x="130" y="75" width="40" height="30" rx="3" fill="var(--accent-glow)" />
+              </svg>
+              <div class="article-tag">Telemedicine</div>
+            </div>
+            <div class="article-body">
+              <div class="article-meta">
+                <span class="article-date">May 14, 2026</span>
+                <span class="article-divider">•</span>
+                <span class="article-read-time">7 min read</span>
+              </div>
+              <h3 class="article-title"><a href="#articles">The Rise of Remote Patient Monitoring Architecture</a></h3>
+              <p class="article-summary">
+                A software engineering perspective on handling continuous vital data pipelines from residential IoT wearable devices securely without performance lags.
+              </p>
+              <a href="#articles" class="article-link">
+                Read Publication
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="link-arrow">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Article 3 -->
+          <article class="article-card glass-card">
+            <div class="article-img-container">
+              <svg class="article-svg-thumbnail" viewBox="0 0 300 180" xmlns="http://www.w3.org/2000/svg">
+                <rect width="100%" height="100%" fill="var(--glass-bg)" />
+                <circle cx="150" cy="90" r="60" fill="none" stroke="var(--accent-glow)" stroke-width="1" stroke-dasharray="5 5" />
+                <path d="M100 140 L120 70 L150 110 L180 60 L200 120" fill="none" stroke="var(--secondary-glow)" stroke-width="2" stroke-linecap="round" />
+                <circle cx="200" cy="120" r="5" fill="var(--accent-glow)" />
+              </svg>
+              <div class="article-tag">Wearable Tech</div>
+            </div>
+            <div class="article-body">
+              <div class="article-meta">
+                <span class="article-date">Apr 28, 2026</span>
+                <span class="article-divider">•</span>
+                <span class="article-read-time">6 min read</span>
+              </div>
+              <h3 class="article-title"><a href="#articles">Unlocking Biomarker Insights from Fitness Wearables</a></h3>
+              <p class="article-summary">
+                How advanced sensors evaluate autonomic nervous system balances using HRV (Heart Rate Variability) analysis during intense cognitive work periods.
+              </p>
+              <a href="#articles" class="article-link">
+                Read Publication
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="link-arrow">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Digital Health Projects Section -->
+    <section id="projects" class="projects-section scroll-reveal">
+      <div class="section-container">
+        <div class="section-header text-center">
+          <h2 class="section-title">Digital Health <span class="gradient-text">Sandbox & Projects</span></h2>
+          <p class="section-subtitle">Interactive prototypes, dashboards, and experimental apps developed to showcase technological solutions.</p>
+        </div>
+
+        <!-- Filter Tab Buttons -->
+        <div class="project-tabs">
+          <button class="tab-btn active" data-filter="all">All Solutions</button>
+          <button class="tab-btn" data-filter="ai">AI Engine</button>
+          <button class="tab-btn" data-filter="iot">IoT Remote</button>
+          <button class="tab-btn" data-filter="ui">Clinical UI</button>
+        </div>
+
+        <!-- Project Cards Grid -->
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1 (AI) -->
+          <div class="project-card glass-card" data-category="ai">
+            <div class="project-image-box">
+              <svg class="project-svg" viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg">
+                <rect width="100%" height="100%" fill="var(--glass-bg)" />
+                <path d="M 40,80 A 100,60 0 0,0 240,80" fill="none" stroke="var(--accent-glow)" stroke-width="2" />
+                <path d="M 40,80 A 100,60 0 0,1 240,80" fill="none" stroke="var(--secondary-glow)" stroke-width="2" />
+                <circle cx="140" cy="80" r="15" fill="var(--accent-glow)" />
+              </svg>
+            </div>
+            <div class="project-details">
+              <span class="project-label">Artificial Intelligence</span>
+              <h3 class="project-name">NeuroDiagnose AI</h3>
+              <p class="project-desc">A deep learning web prototype developed to identify high-risk neurological lesions in volumetric MRI brain scans.</p>
+              <div class="project-tags">
+                <span>Python</span>
+                <span>TensorFlow</span>
+                <span>React</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 (IoT) -->
+          <div class="project-card glass-card" data-category="iot">
+            <div class="project-image-box">
+              <svg class="project-svg" viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg">
+                <rect width="100%" height="100%" fill="var(--glass-bg)" />
+                <rect x="110" y="30" width="60" height="100" rx="10" fill="none" stroke="var(--secondary-glow)" stroke-width="2" />
+                <line x1="80" y1="80" x2="110" y2="80" stroke="var(--accent-glow)" stroke-width="2" />
+                <line x1="170" y1="80" x2="200" y2="80" stroke="var(--accent-glow)" stroke-width="2" />
+                <circle cx="140" cy="80" r="10" fill="var(--accent-glow)" />
+              </svg>
+            </div>
+            <div class="project-details">
+              <span class="project-label">IoT Integration</span>
+              <h3 class="project-name">BioSync Smart Wearable Gateway</h3>
+              <p class="project-desc">Real-time Bluetooth Low Energy (BLE) vital receiver that logs metrics securely into local database architectures.</p>
+              <div class="project-tags">
+                <span>Node.js</span>
+                <span>Web Bluetooth API</span>
+                <span>SQLite</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 (UI) -->
+          <div class="project-card glass-card" data-category="ui">
+            <div class="project-image-box">
+              <svg class="project-svg" viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg">
+                <rect width="100%" height="100%" fill="var(--glass-bg)" />
+                <rect x="30" y="30" width="220" height="100" rx="5" fill="none" stroke="var(--accent-glow)" stroke-width="1.5" />
+                <circle cx="50" cy="50" r="5" fill="var(--secondary-glow)" />
+                <line x1="70" y1="50" x2="230" y2="50" stroke="var(--text-muted)" stroke-width="1.5" />
+                <line x1="50" y1="80" x2="180" y2="80" stroke="var(--accent-glow)" stroke-width="2" />
+                <line x1="50" y1="100" x2="130" y2="100" stroke="var(--text-muted)" stroke-width="1.5" />
+              </svg>
+            </div>
+            <div class="project-details">
+              <span class="project-label">Clinical UI / UX</span>
+              <h3 class="project-name">CareFlow Clinical Ward Dashboard</h3>
+              <p class="project-desc">Highly accessible telemetry visualizer styled specifically to eliminate clinician notification fatigue.</p>
+              <div class="project-tags">
+                <span>HTML5 / CSS3</span>
+                <span>D3.js</span>
+                <span>Vanilla JS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter & Contact Form Section -->
+    <section id="contact" class="contact-section scroll-reveal">
+      <div class="section-container max-w-sm">
+        <div class="contact-box glass-card shadow-card">
+          <div class="contact-glow"></div>
+          <div class="text-center">
+            <h2 class="section-title">Stay <span class="gradient-text">Informed</span></h2>
+            <p class="section-subtitle">Subscribe to the digital health circular for monthly summaries of medical tech advancements.</p>
+          </div>
+
+          <form id="newsletter-form" class="contact-form">
+            <div class="form-group">
+              <input type="text" id="contact-name" class="contact-input" placeholder=" " required>
+              <label for="contact-name" class="contact-label">Full Name</label>
+            </div>
+            <div class="form-group">
+              <input type="email" id="contact-email" class="contact-input" placeholder=" " required>
+              <label for="contact-email" class="contact-label">Email Address</label>
+            </div>
+            <div class="form-group select-wrapper">
+              <select id="contact-interest" class="contact-input" required>
+                <option value="" disabled selected hidden></option>
+                <option value="ai">Medical AI & ML</option>
+                <option value="iot">Remote Patient Monitors (IoT)</option>
+                <option value="clinical">UX / EHR Innovations</option>
+              </select>
+              <label for="contact-interest" class="contact-label">Primary Interest</label>
+            </div>
+            <button type="submit" id="btn-subscribe" class="btn btn-primary btn-full shadow-glow">
+              <span>Subscribe to Circular</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="btn-icon">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </form>
+
+          <!-- Success Alert Message (Hidden Initially) -->
+          <div id="newsletter-success" class="success-alert hidden">
+            <div class="success-icon">✓</div>
+            <h4 class="success-title">Subscription Completed!</h4>
+            <p class="success-desc">Thank you for subscribing. You have been successfully enrolled in the PulseHealth circular.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="site-footer">
+    <div class="section-container footer-content">
+      <div class="footer-left">
+        <span class="footer-logo">Pulse<span class="logo-highlight">Health</span></span>
+        <p class="footer-desc">Pioneering the future boundary of digital medicine and patient software usability.</p>
+      </div>
+      <div class="footer-links-container">
+        <ul class="footer-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#wellness">Wellness Hub</a></li>
+          <li><a href="#about">About</a></li>
+        </ul>
+        <ul class="footer-links">
+          <li><a href="#articles">Articles</a></li>
+          <li><a href="#projects">Sandbox</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <div class="section-container footer-bottom-inner">
+        <span class="copyright">© 2026 PulseHealth. Created with HTML, CSS, and Vanilla JS.</span>
+        <div class="social-links">
+          <a href="#" class="social-btn" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="Twitter">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll To Top Button -->
+  <button id="btn-scroll-top" class="scroll-top-btn" aria-label="Scroll to top of page">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+      <line x1="12" y1="19" x2="12" y2="5"></line>
+      <polyline points="5 12 12 5 19 12"></polyline>
+    </svg>
+  </button>
+
+  <!-- Custom JavaScript Logic -->
+  <script src="app.js"></script>
+</body>
+</html>
